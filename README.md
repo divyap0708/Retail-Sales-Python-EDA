@@ -25,3 +25,9 @@ Superstore-style retail sales dataset containing order details, customer informa
 - Sales exhibit clear seasonality across months.
 - A small number of sub-categories contribute a large portion of revenue.
 - Sales distribution is right-skewed, indicating high-value orders.
+
+
+Dataset Source: Kaggle Sales Forecasting / Superstore-style dataset
+
+Note: Dataset used for educational/portfolio purposes.
+
